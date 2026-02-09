@@ -1,1 +1,2 @@
-# mth115-git-practise
+Nischal
+Reading
